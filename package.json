@@ -1,0 +1,17 @@
+{
+  "name": "instagram-agent-safe",
+  "version": "1.0.0",
+  "description": "Safe agent-like Instagram finder: open tabs, copy DM template, track history.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "json2csv": "^5.0.7",
+    "node-fetch": "^3.3.2"
+  }
+}
